@@ -1,26 +1,45 @@
-# AI Email Spam Detection
+# AI Email Spam and Phishing Analysis
 
-An AI/ML project focused on email spam detection.
+A command-line AI assistant that analyzes email text and classifies it as SPAM, PHISHING, or LEGITIMATE.
 
-## Overview
-The goal of this project is to explore classifying email or message content as spam or legitimate (ham) using machine-learning techniques. Refer to the source code and notebooks for the implemented preprocessing steps, model, and evaluation.
+## Features
+- Accepts email text from the command line.
+- Sends the text to a generative AI model for analysis.
+- Requests a risk level, reasons, and a recommended action.
+- Continues accepting messages until the user types `exit`.
 
-## Getting Started
+## Tech Stack
+- Node.js
+- JavaScript (ES Modules)
+- Google GenAI SDK
+- dotenv
+
+## Run Locally
+
+**Prerequisites:** Node.js, npm, and a Gemini API key.
+
 ```bash
 git clone https://github.com/yasmin632/AI-Email_Spam_detection.git
 cd AI-Email_Spam_detection
+npm install
 ```
 
-Install the Python packages required by the project. If a `requirements.txt` file is present, run:
+Create a local `.env` file:
+
+```env
+GEMINI_API_KEY=your_gemini_api_key
+```
+
+Run the application:
 
 ```bash
-pip install -r requirements.txt
+node index.js
 ```
 
-Run the notebook or Python entry point included in the repository.
+Enter an email when prompted. Type `exit` to close the program.
 
-## Project Status
-See the repository for the current model and implementation.
+## Important
+This is an AI-assisted analysis tool, not a guaranteed spam filter. Review results before taking action and do not submit private or sensitive emails to an external AI service without authorization.
 
 ## Author
 [Yasmin Sanadi](https://github.com/yasmin632)
